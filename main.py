@@ -1,10 +1,6 @@
 import json
 
 def extract_product(text):
-    """
-    Simulates prompt engineering extraction logic
-    (later can be replaced with LLM API)
-    """
 
     text = text.lower()
 
@@ -14,7 +10,6 @@ def extract_product(text):
 
     words = text.split()
 
-    # Simple heuristic extraction
     for i, word in enumerate(words):
 
         # price extraction
@@ -39,7 +34,7 @@ def extract_product(text):
 
 
 def main():
-    print("\n🧠 JSON PRODUCT EXTRACTOR TOOL")
+    print("\n JSON PRODUCT EXTRACTOR TOOL")
     print("-" * 40)
 
     while True:
@@ -50,7 +45,7 @@ def main():
 
         result = extract_product(text)
 
-        print("\n📦 Extracted JSON:")
+        print("\n Extracted JSON:")
         print(json.dumps(result, indent=4))
 
 
